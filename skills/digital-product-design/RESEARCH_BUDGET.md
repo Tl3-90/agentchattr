@@ -36,4 +36,13 @@ Set before any paid scraper call. Approved by the user on 2026-12-01.
 
 ## Ledger
 
-Filled in after research (see bottom of this file).
+Totals from each research agent's call log. TinyFish dollar figures are estimates from the listed rates, not wallet-confirmed.
+
+| Area | TinyFish | Apify (rag-web-browser) | Firecrawl |
+|---|---|---|---|
+| UX | 8 searches, 30 URLs, ~$0.07 | 8 calls, 6 usable | 1 search, 5 scrapes, 7 credits |
+| UI | 12 searches, 40 URLs, ~$0.10 | 7 calls, 7 usable | 1 search, 7 scrapes, 9 credits |
+| Design Systems | 12 searches, 40 URLs, ~$0.10 | 12 calls, 6 usable cross-checks | 4 searches, 4 scrapes, 1 developer search; 12 credits reported (developer search cost not reported) |
+| **Total** | **~$0.27 of $0.75** | **27 calls, compute only** | **28 credits reported of 150** |
+
+All three tools stayed under their caps. Failures were logged and rerouted to a different tool, never retried on the same tool and site.
