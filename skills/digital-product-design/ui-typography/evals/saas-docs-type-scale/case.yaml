@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: saas-docs-type-scale
+expected_outcome: |
+  A markdown file tessera-typography.md with a role-based type scale (e.g., display/headline/title/body/label/code) reducing the many heading sizes to a small set; body at least 16px/1rem; unitless body line-height around 1.4-1.6; measure limited (about 45-90 characters, e.g., max-width ~65ch); fluid sizes using clamp() with rem minimums and no pure vw font sizes; CSS custom properties; guidance for code blocks/monospace; accessibility checks (contrast 4.5:1, 200% resize, WCAG 1.4.12 text spacing, no fixed heights).

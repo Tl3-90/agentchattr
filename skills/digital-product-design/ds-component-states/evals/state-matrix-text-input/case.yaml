@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: state-matrix-text-input
+expected_outcome: |
+  `nimbus-text-input-states.md` contains a state matrix table covering enabled/default, hover, focus (with a specified visible focus indicator), filled, disabled, read-only (distinguished from disabled: readable/focusable but not editable), error, error+focus, loading/validating, each mapped to tokens rather than raw values; lists valid combinations and impossible ones (e.g. disabled+hover/focus); includes ARIA notes (aria-invalid with associated error message, aria-disabled/disabled, aria-busy or live region for validating, readonly); requires error not be colour-only; and a contrast plan citing 3:1 for non-text UI/state indicators and focus ring against adjacent colours and 4.5:1 for text, checked in both light and dark themes.

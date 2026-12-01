@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: design-system-focus-and-targets
+expected_outcome: |
+  A markdown file atlas-hr-component-a11y.md with per-component requirements: text contrast 4.5:1 and non-text/state contrast 3:1 for every state; a focus indicator spec using :focus-visible, at least 2px, two-color or otherwise >= 3:1 on light and dark (referencing 2.4.7 AA and 2.4.13 AAA); keyboard behavior following WAI-ARIA APG (Tab into tab list single tab stop, arrow keys between tabs, roving tabindex, Enter/Space activation, focus vs selection distinction); targets >= 24x24 CSS px (44x44 enhanced); checkbox and link non-color cues; prefers-reduced-motion for transitions; testing checklist.

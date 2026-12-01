@@ -77,6 +77,6 @@ User goal, entry point, platform(s), input methods
 - ux-wireframing / ux-prototyping — express and test the behaviour
 - ux-usability-testing — validate with real users
 - ui-* skills — visual treatment of states
-- ds-* skills — encode states and behaviour in components
+- `ds-component-states`, `ds-component-specifications` — encode states and behaviour in components
 
 See `references/sources.md`.

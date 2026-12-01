@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: content-style-guide-health
+expected_outcome: |
+  `pulse-content-style-guide.md` is explicitly a content style guide with a named audience, a few principles, voice vs tone distinction with a tone guide per situation (error, success/confirmation, empty state), mechanics rules choosing one capitalisation style for buttons/headings, one unambiguous date format, number and abbreviation rules (e.g. spell out 'date of birth'), and formatting rules. Every rule has a reason and do/don't examples, including rewrites of the three error messages into plain, helpful, non-blaming text that says what happened and how to fix it. It includes owner/version/review date or a changelog and notes accessibility/plain-language considerations.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: white-label-theming-review
+expected_outcome: |
+  `clinicly-white-label-theming.md` explains why injecting raw brand colours into roles fails (contrast relationships that pass for one palette fail for another) and proposes layered tokens: brand primitives supplied per tenant, a limited set of brand semantic roles (accent, on-accent, display font) derived or validated with paired foreground tokens, while structural tokens (spacing/grid) and accessibility-critical tokens stay shared or constrained. It defines guardrails: automatic contrast validation (4.5:1 text, 3:1 UI), choosing or generating on-colours, fallbacks when a brand colour fails, limits on font choices and density as a separate theme axis. It describes implementation (CSS custom properties/theme files, token build) and a QA checklist per tenant theme.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: dark-mode-theme-spec
+expected_outcome: |
+  `tandem-dark-theme-spec.md` keeps the semantic token names stable and maps each to primitives for light and dark (not a naive inversion), pairs backgrounds with foreground ('on') tokens, defines dark surface layering where raised surfaces get lighter steps, specifies a separate focus-ring token checked for ≥3:1 against adjacent colours in both themes, and requires text 4.5:1 (large 3:1) per theme with ratios computed rather than guessed. It describes the switching mechanism (CSS custom properties under a data attribute/class plus prefers-color-scheme default; Figma variable modes), forbids redefining global tokens in components, and gives migration steps replacing raw #3D5AFE usages with semantic tokens, plus a QA checklist (icons, borders, status not colour-only, charts, images, shadows).

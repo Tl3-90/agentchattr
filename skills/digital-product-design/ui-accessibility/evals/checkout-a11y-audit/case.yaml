@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: checkout-a11y-audit
+expected_outcome: |
+  A markdown file greenhouse-checkout-a11y-audit.md with an issues table citing success criteria and levels: placeholder-only labels and #B0B0B0 contrast failing 1.4.3 (4.5:1); red-border-only required/error indication failing 1.4.1; mouse-only date picker failing keyboard operability with APG grid/date-picker keyboard pattern fix; 16x16 unlabeled icon button failing 2.5.8 (24x24) and missing accessible name; outline:none failing 2.4.7 with :focus-visible fix; auto-scrolling banner needing pause (2.2.2); disappearing error toast needing persistent inline errors and announcement; prioritisation and concrete fixes; test method (keyboard, zoom, screen reader).

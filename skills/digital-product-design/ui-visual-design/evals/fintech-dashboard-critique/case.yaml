@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: fintech-dashboard-critique
+expected_outcome: |
+  A markdown file ledgerly-dashboard-review.md containing a structured visual critique: states context/primary task; describes the eye path (squint test); audits scale, hierarchy, balance, contrast and grouping; flags the five identical filled buttons and recommends a single primary action with secondary/tertiary treatments; flags #A0A0A0 13px text as failing 4.5:1 contrast and proposes a darker value; flags color used for two meanings (category vs status) and color-only status; recommends making overdue invoices stand out with more than color; findings are prioritised (blocker/major/minor) with concrete fixes; mentions interactive states/focus.

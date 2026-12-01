@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: component-or-pattern-triage
+expected_outcome: |
+  `orbit-pattern-triage.md` classifies items by the component vs pattern distinction: toggle switch and avatar with status dot as components (single UI elements with props/states); bulk-edit, recover from failed import and confirmation page as patterns (user tasks/page types combining components and content); empty state reasonably justified either way (often a component used within a pattern) with explicit reasoning. The pattern page for CSV import recovery is task-named, has when to use/not use, step-by-step how it works, components used, content and error messages (what went wrong, which rows, how to fix), accessibility, variations, examples and research/changes sections.

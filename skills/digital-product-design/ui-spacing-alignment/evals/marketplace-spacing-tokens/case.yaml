@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: marketplace-spacing-tokens
+expected_outcome: |
+  A markdown file kiln-loom-spacing.md defining a small spacing scale based on a 4/8 unit as CSS custom properties; explains padding vs gap vs margin; relationship ladder (inside group < between groups < between sections) applied to product cards and checkout form (label-field, field-field, group-group); migration table mapping old values to nearest tokens; alignment rules (single leading edge, baseline alignment); notes on targets and text resize (no fixed heights); logical properties for RTL.

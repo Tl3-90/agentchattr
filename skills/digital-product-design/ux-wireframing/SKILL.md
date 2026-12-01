@@ -22,7 +22,7 @@ Produce annotated wireframes that communicate structure, priority and behaviour 
 ## Method
 
 1. **Gather inputs:** user goal and flow (ux-user-flows), IA/navigation (ux-information-architecture), content inventory, constraints (platform, breakpoints, existing design system).
-2. **List the patterns needed** (e.g., search, filters, form, table, stepper) and reuse known patterns from the design system (digital.gov; ds-* skills).
+2. **List the patterns needed** (e.g., search, filters, form, table, stepper) and reuse known patterns from the design system (digital.gov; `ds-design-patterns`).
 3. **Prioritise content per screen:** rank each element by importance to the primary task; the top 1–3 items get prime position.
 4. **Sketch 2–3 alternatives** at low fidelity for key screens; compare against the task.
 5. **Refine one direction to mid-fi:** consistent grid/zones, greyscale hierarchy, real labels and representative data, primary action clearly distinguished.
@@ -92,6 +92,6 @@ Use ASCII wireframes in fenced blocks (or HTML skeletons if requested), one per 
 - ux-information-architecture — navigation structure
 - ux-interaction-design — states and behaviour to annotate
 - ux-prototyping — link wireframes into a testable prototype
-- ds-* — reuse design-system components
+- `ds-component-libraries` — reuse design-system components
 
 See `references/sources.md`.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pet-clinic-palette
+expected_outcome: |
+  A markdown file pawpath-color-system.md defining color roles (surface/neutral, primary, secondary/accent, semantic success/warning/error/info, on-colors) for light and dark themes; names a harmony and applies proportion guidance like 60-30-10 with accent reserved for primary actions; notes that orange #F28C28 with white text likely fails 4.5:1 and adjusts (e.g., darker orange or dark text); includes a contrast matrix with ratios and requirement (4.5:1 text, 3:1 large/non-text) and pass/fail; states color is not the only cue for status; dark theme remapped rather than inverted; usage and never-use notes.

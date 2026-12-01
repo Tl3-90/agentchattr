@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: spec-sheet-toast
+expected_outcome: |
+  `beacon-toast-spec.md` follows a spec structure: anatomy table naming each element; properties table with tone options, action, dismissible and defaults plus tokens switched; layout/spacing via tokens; text wrapping/overflow rules (max lines, long translated strings); behaviour table (events/keys → state changes, auto-dismiss duration with pause on hover/focus, no auto-dismiss or longer time when an action is present, stacking/queueing); motion with duration/easing tokens; testable accessibility statements (live region/status role vs alert for errors, not stealing focus, keyboard access to the action and dismiss, sufficient time); component tokens with alias to semantic tokens and defaults; platform notes for web/iOS/Android units and conventions; version history. It distinguishes spec (how to build) from usage guidelines.

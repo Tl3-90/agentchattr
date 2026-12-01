@@ -102,6 +102,6 @@ When synthesising findings, structure each insight as: observation (with evidenc
 - ux-journey-mapping — synthesise research into a journey map
 - ux-information-architecture — card sorting and tree testing
 - ux-prototyping — artefacts to put in front of users
-- ds-* skills — when findings affect shared components or patterns
+- `ds-design-patterns`, `ds-governance` — when findings affect shared components or patterns
 
 See `references/sources.md` for sources.

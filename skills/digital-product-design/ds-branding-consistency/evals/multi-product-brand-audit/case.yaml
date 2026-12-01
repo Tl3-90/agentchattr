@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: multi-product-brand-audit
+expected_outcome: |
+  `ardent-brand-consistency-audit.md` defines the brand core and extends each attribute into is/is-not statements; maps attributes to system levers (color roles, typography, radius/shape, motion, imagery, voice and tone, carrier components). Its findings table classifies issues by layer (visual, layout, content/tone, logo) — divergent blues, stretched logo (logo rules: proportional scaling, clear space, minimum size, colour pairings), inconsistent tone in error messages, three radii — and names the source to fix (shared tokens, shared components, content guidelines, asset library) rather than patching screens. It recommends governance for ongoing consistency and checks across platforms, while noting consistency should not override usability/accessibility.

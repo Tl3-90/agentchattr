@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: disabled-button-review
+expected_outcome: |
+  `crate-checkout-states-review.md` flags: removing the focus outline with no replacement fails WCAG 2.4.7 (focus visible) and proposes a specified focus ring meeting 3:1 against adjacent colours; disabled submit buttons are confusing and low-contrast (GOV.UK-style advice to avoid them) — recommends keeping the button enabled and showing validation errors, or explaining why unavailable; selected shipping option conveyed by colour alone violates 1.4.1 and needs an additional indicator (check/radio, text, border weight) and 3:1 for state indicators; notes hover is pointer-only and must not carry essential info. Provides a corrected state table (enabled, hover, focus, pressed, loading, error, selected) mapped to tokens and ARIA attributes.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: library-catalog-review
+expected_outcome: |
+  `fernway-travelcard-review.md` identifies the problems: mismatched names between design and code (TravelCard vs OfferTile) and props (color/big vs theme/size), vague description with no when-to-use/when-not-to-use, appearance-based option values, missing anatomy, states, accessibility, tokens, code snippet/location, owner and status. The rewrite uses a single agreed name across Figma, code and docs, a clear purpose and usage guidance, a properties table with purpose-based values and defaults, states, anatomy, tokens, accessibility (e.g. heading level, link/click target, image alt text), code import/location and status/owner/version.

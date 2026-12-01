@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: news-card-container-queries
+expected_outcome: |
+  A CSS file article-card.css that uses container queries (container-type: inline-size and @container rules) so the card switches layouts (stacked vs horizontal vs featured) based on container width rather than viewport; fluid type using clamp() with rem minimums (no pure vw); responsive images with max-width/aspect-ratio; no fixed heights; includes a prefers-reduced-motion consideration if transitions are used; a comment header explaining why container queries instead of media queries.

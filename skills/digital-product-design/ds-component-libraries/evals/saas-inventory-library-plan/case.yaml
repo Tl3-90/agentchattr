@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: saas-inventory-library-plan
+expected_outcome: |
+  `shiftboard-component-library-plan.md` contains an inventory table consolidating duplicates (buttons, date pickers, cards, modals, tables) into a smaller set of proposed components; a hierarchy that distinguishes simple elements (atoms), groups (molecules) and complex sections (organisms such as header/nav, data table) and notes it is a mental model not a strict build order; the pay calculator is treated as a product-specific one-off (snowflake) tracked for possible later promotion. It has catalog entries for three priority components with purpose/when to use, anatomy, properties/variants, states, tokens, accessibility notes, Figma + code location and owner/status. It describes shared naming across Figma/code/docs, Storybook stress-test stories (long text, empty), and release outputs beyond code (Figma kit, tokens, docs) with versioning and adoption tracking.

@@ -81,6 +81,6 @@ If building, deliver a single HTML file: semantic markup, visible focus, all tes
 - ux-user-flows — the paths to make work
 - ux-interaction-design — states and feedback to simulate
 - ux-usability-testing — run the sessions
-- ui-* / ds-* — high-fidelity visuals and real components
+- `ui-visual-design`, `ds-component-libraries` — high-fidelity visuals and real components
 
 See `references/sources.md`.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: recipe-site-article-layout
+expected_outcome: |
+  A markdown file saltbox-recipe-layout.md that ranks content by priority for the cooking task; proposes a grid per breakpoint (columns, gutters, margins) for compact/medium/expanded; on wider screens places ingredients alongside steps (e.g., sticky supporting pane) to remove back-and-forth; groups related content with spacing (intra < inter group); defines regions top-to-bottom/leading-to-trailing; considers line length; states reading/focus order matching DOM; may include an ASCII wireframe; handles ads without breaking hierarchy.

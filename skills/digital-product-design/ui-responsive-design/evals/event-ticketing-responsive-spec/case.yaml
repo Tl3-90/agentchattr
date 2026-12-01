@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: event-ticketing-responsive-spec
+expected_outcome: |
+  A markdown file gatehouse-responsive-spec.md with breakpoints defined by width ranges (e.g., compact <600, medium 600-839, expanded 840+), layout and pane decisions per class (summary becomes sticky bottom bar/sheet on compact), filters relocated (bottom sheet) and hover menus replaced for touch, seat map treated as 2D content (allowed exception to reflow) with zoom/pan and accessible alternative list, touch targets at least 24x24 CSS px (aim 44-48), fluid type with clamp() and rem, no fixed 1200px width, example CSS with media/container queries and pointer media features, and a test matrix including 320px, 200%/400% zoom and landscape phones.

@@ -84,6 +84,6 @@ Produce a usability test plan and moderator script (and, when data exists, a fin
 - ux-prototyping — preparing what you test
 - ux-interaction-design — heuristic review before testing
 - ux-information-architecture — tree tests for navigation-only questions
-- ui-* / ds-* — fixing visual or component-level issues found
+- `ui-visual-design`, `ui-accessibility`, `ds-component-states` — fixing visual or component-level issues found
 
 See `references/sources.md`.

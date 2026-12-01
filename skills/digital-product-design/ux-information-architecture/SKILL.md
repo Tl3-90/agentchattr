@@ -83,6 +83,6 @@ Produce an IA proposal (structure + labels + evidence plan) that matches how use
 - ux-user-flows — task paths through the structure
 - ux-wireframing — turning the IA into navigation layouts
 - ui-layout-composition — visual placement of navigation
-- ds-* — navigation components in the design system
+- `ds-design-patterns`, `ds-component-libraries` — navigation patterns and components
 
 See `references/sources.md`.

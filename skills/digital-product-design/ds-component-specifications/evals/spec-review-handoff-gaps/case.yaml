@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: spec-review-handoff-gaps
+expected_outcome: |
+  `marlow-select-spec-review.md` explains why relying on Inspect and a redline is insufficient (hidden behaviour, code-only props, accessibility, multi-platform divergence) and lists missing items: anatomy naming, properties/options and defaults, all states, layout for long options/overflow and truncation, behaviour for mouse/keyboard/touch (open/close keys, typeahead, focus return), accessibility (role/labelling, announcements, focus order), component tokens instead of raw #0A66C2/16px, platform notes, version history. It provides a corrected spec outline using these sections and a list of concrete open questions for design and engineering to agree (API alignment), plus a recommendation for a shared spec location and review process.

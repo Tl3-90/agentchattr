@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: card-variant-explosion
+expected_outcome: |
+  `plotline-card-variants.md` diagnoses variant explosion from compound values (Featured-Rental, Sold-Featured), mixing concerns (theme, device size), and content choices encoded as variants. It recommends separating independent axes (e.g. listing status/emphasis vs featured boolean), moving Theme to theme tokens/modes, replacing 'Mobile' with responsive behaviour or a defined size scale, making Image a boolean and Badge an instance-swap or enum of a nested Badge component, using text properties for content. The final API table has properties, types, values, defaults, design/code mapping, invalid combinations and usage rules, with tokens switched per value.

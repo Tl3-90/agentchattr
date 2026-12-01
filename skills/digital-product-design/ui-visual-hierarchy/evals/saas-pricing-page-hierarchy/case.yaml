@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: saas-pricing-page-hierarchy
+expected_outcome: |
+  A markdown file brightdesk-pricing-hierarchy.md that writes an intended viewing order; diagnoses flat hierarchy (equal sizes, identical buttons, weak recommended-plan cue); proposes scale changes (e.g., larger price), one primary CTA per card with demoted secondary/tertiary actions, emphasis of the recommended plan using more than color (size, position, border, label), limited sizes and contrast treatments; fixes 12px light gray feature text to meet 4.5:1; provides a table of element, intended rank, current, change.
