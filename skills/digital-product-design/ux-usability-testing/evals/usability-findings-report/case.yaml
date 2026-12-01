@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: usability-findings-report
+expected_outcome: |
+  A registration-findings.md that synthesises the notes into distinct issues with evidence counts (e.g. icon-only 'Add to schedule' affected 4 of 5 with one task failure; waitlist vs registered confusion 2 of 5; back button losing selections 1 of 5; clutter comment as opinion from 1 participant), assigns severity with reasoning, and gives concrete recommendations (text label/clear signifier, explicit status wording, preserving state or warning on back); notes what worked well (course search); avoids presenting the 5-user results as statistically significant; and recommends a follow-up test round after fixes.

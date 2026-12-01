@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: file-upload-interaction-spec
+expected_outcome: |
+  An upload-interaction-spec.md that inventories the upload elements with signifiers, input methods (mouse, touch, keyboard, drag-and-drop with an accessible alternative) and states (default, hover, focus, dragging, uploading, success, error, disabled); defines feedback by duration (immediate acknowledgement, progress indication for long uploads with ability to cancel, consistent with ~0.1 s/1 s/10 s limits); specifies error prevention (stating size/type limits up front) and plain-language, specific error messages with recovery; handles mistaken deletion via undo or confirmation with rationale; addresses screen-reader announcements and not relying on colour alone; and covers empty, partial and complete screen states.

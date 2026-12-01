@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: gym-class-booking-flow
+expected_outcome: |
+  A class-booking-flow.md defining the user, goal and success criterion; listing multiple entry points (app home, shared link while logged out, notification) with user context; a numbered happy path of user actions paired with system responses; a diagram (e.g. Mermaid flowchart) using start/end, step, decision and input notation; alternate/error paths for full class/waitlist, no credits remaining, not logged in (returning to the class after login), cancellation/back and network failure, each with recovery; and a screen/state inventory for wireframing. It keeps to one task in one product, without journey-map emotions.

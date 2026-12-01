@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: telehealth-first-visit-journey
+expected_outcome: |
+  A telehealth-journey-map.md for a single actor (first-time patient) and scenario with stated goal/expectations; phases spanning recognising need through follow-up; per phase: actions, touchpoints/channels (Google, email, app, pharmacy), thoughts/questions, an emotion rating with reason, and pain points grounded in the provided evidence (insurance details, timezone confusion, spam email, audio issues, prescription uncertainty, buried PDF) while flagging anything assumed; positive moments (doctor rating) reflected; and a prioritised opportunity list with owners and success metrics.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pet-adoption-listing-wireframes
+expected_outcome: |
+  A pet-adoption-wireframes.md containing text/ASCII wireframes for the listing and profile pages at desktop and mobile widths; each screen has a clear primary action (e.g. view profile / start inquiry), visible filters for species, age, size and location, and content prioritised for the adopter's task; realistic labels and sample data rather than lorem ipsum; empty/no-results, loading and error states; numbered annotations explaining behaviour, content rules and accessibility (heading order, focus order, labels); no colour/brand styling decisions; and open questions or alternatives considered.
