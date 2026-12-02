@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: token-audit-legacy-json
-expected_outcome: |
-  `harbor-token-audit.md` lists concrete problems: missing `$` prefixes/`$type` (legacy `value` keys), duplicate values (`blue` vs `button-blue` vs `primary`), names differing only by case (`Primary`/`primary`), a period inside a name (`gray.light`, forbidden in DTCG), appearance-based names (`red-text`, `button-blue`) instead of purpose-based semantic names, a dimension without a unit (`16`) and an off-scale value (`7px`), and old alias syntax `{color.blue.value}`. It proposes tiers (primitive → semantic → component), a naming grammar, and provides a corrected DTCG excerpt with `$value`/`$type`, `{value, unit}` dimensions and `{color.x}` aliases. Migration plan includes steps such as mapping old→new names, marking old names `$deprecated` with replacements, updating the Style Dictionary build, and a contrast/visual regression check.

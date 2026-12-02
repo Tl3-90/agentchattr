@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: banking-app-dynamic-type
-expected_outcome: |
-  A markdown file northfield-ios-typography.md recommending iOS text styles aligned with Apple's Dynamic Type (e.g., Body 17pt default, Headline, Subhead, Footnote, Caption sizes) and noting iOS minimum 11pt; replaces Light weight with Regular or heavier; removes/limits tiny all-caps labels (or adds letter-spacing and size); mapping table from current to new styles; explains supporting Dynamic Type and preserving hierarchy at larger sizes, avoiding fixed-height containers/truncation; contrast requirements; limited number of typefaces.

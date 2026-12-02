@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: editor-toolbar-icon-audit
-expected_outcome: |
-  A markdown file quillpad-toolbar-icon-audit.md that flags mixed styles/stroke weights and recommends one family and style; flags 16x16 targets with 2px spacing as failing WCAG 2.5.8 (24x24 CSS px or spacing) and proposes larger hit areas; flags missing accessible names and labels; addresses ambiguous sync icon (label or different metaphor, test with users); suggests grouping and overflow for 22 buttons; covers contrast 3:1 for icons and focus states; provides a fix table.

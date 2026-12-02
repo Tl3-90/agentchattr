@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: landing-page-motion-audit
-expected_outcome: |
-  A markdown file orbitly-motion-audit.md that flags: continuous spinning and auto-advancing carousel without pause (WCAG 2.2.2, > 5s) and requires pause/stop controls; blinking badge at 5 flashes per second violating the three-flashes limit (2.3.1); 1.2s linear scroll animations as too slow and unnatural (recommend ~200-400ms with ease-out or none); parallax/large movement as vestibular trigger needing prefers-reduced-motion handling (2.3.3); includes CSS with transform/opacity transitions and an @media (prefers-reduced-motion: reduce) block; prioritised fixes.

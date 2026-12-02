@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: signup-inline-validation
-expected_outcome: |
-  A markdown file lumen-inline-validation.md that defines for each field the trigger (blur / after typing pause, not every keystroke for errors), rules (formats, async availability check with loading state, debounce), feedback placed next to the field with text messages and icons (not color alone), password requirements checklist updating as criteria are met, success states, error recovery, ARIA (aria-describedby, aria-invalid, live region for async result), timing (immediate feedback within ~100ms for local checks), focus management on submit errors, and reduced motion.

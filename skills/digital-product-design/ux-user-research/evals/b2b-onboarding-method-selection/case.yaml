@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: b2b-onboarding-method-selection
-expected_outcome: |
-  An onboarding-research.md that explains (with reasoning) why a feature-preference survey alone is weak — users cannot reliably predict future use and say/do differ — and recommends a mix of methods matched to questions: e.g. contextual/field observation or interviews about recent onboarding experiences, analytics/funnel data for where admins drop off, and usability testing of onboarding prototypes; distinguishes qualitative (why) from quantitative (how many) uses, possibly keeping a survey for sizing; includes prioritised research questions, participant criteria with small iterative rounds, timeline, and how findings feed product decisions.

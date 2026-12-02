@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: password-reset-wireflow
-expected_outcome: |
-  A password-reset-wireflow.md presenting a wireflow: a sequence of simple screen sketches (ASCII or described frames) where each transition names the specific triggering control/hotspot, including same-screen state changes (e.g. inline validation, confirmation message); covers entry, email request with privacy-safe confirmation messaging, email link, new password entry with clear requirements, success and sign-in; handles expired/used links, mistyped email, password rule failures, and rate limiting, each with plain-language errors and recovery; and notes system feedback at each step.

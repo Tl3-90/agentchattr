@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: council-website-ia-restructure
-expected_outcome: |
-  A council-ia.md that rejects the department-based structure in favour of residents' mental models/tasks; plans an open card sort (representative cards ~30–50, avoiding shared label words, at least ~15 participants for qualitative or 30+ for quantitative) followed by tree testing of the resulting hierarchy (not closed card sorting alone); proposes a draft task-oriented top-level structure with clear, specific labels (e.g. bins/recycling, parking, council tax) and no vague catch-all category; defines tree-test tasks that avoid using label words with correct answers and success targets (higher for critical tasks, referencing success/directness/first-click metrics); and notes iteration based on results.

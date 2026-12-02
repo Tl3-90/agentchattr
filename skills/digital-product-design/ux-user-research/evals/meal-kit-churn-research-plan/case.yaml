@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: meal-kit-churn-research-plan
-expected_outcome: |
-  A research-plan.md that turns the team's competing assumptions (price vs delivery slots) into neutral research questions; maps each question to a method, favouring behavioural evidence and combining qualitative interviews (with recent cancellers, using critical-incident / specific-story prompts) with quantitative data such as cancellation analytics or exit-survey data; defines user groups and screener criteria with small rounds (roughly 4–8 or ~5 per group) that fit the two-week timeline; includes consent/data-handling and inclusive recruitment notes; and contains a discussion guide with intro script, warm-up, open neutral non-leading questions and follow-ups, explicitly avoiding questions that ask users to predict future behaviour or pick features.

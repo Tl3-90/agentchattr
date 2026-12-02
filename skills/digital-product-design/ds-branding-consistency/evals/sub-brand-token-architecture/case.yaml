@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: sub-brand-token-architecture
-expected_outcome: |
-  `grocery-multibrand-architecture.md` proposes one component library with brand themes: shared structure (grid, spacing, component anatomy/behaviour) and brand-specific primitives and limited semantic roles (colour, typography incl. serif headings, radius/shape, imagery, voice). It documents tokens with brand theme, token name (stable across brands), role (stable), and value (per brand), and states guardrails (contrast thresholds, minimum sizes) that brands cannot override. It includes a shared vs flexible table, explains how components reference semantic tokens so brands differ through values not forks, and addresses the risk of over-consistency.

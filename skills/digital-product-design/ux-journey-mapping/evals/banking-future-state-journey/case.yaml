@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: banking-future-state-journey
-expected_outcome: |
-  A loan-journey-future.md that labels itself future-state/assumption-based, explicitly flagging assumptions and not presenting invented quotes as research; defines one actor (small-business owner) and scenario with expectations; covers phases across channels (research, eligibility, application, documents, decision, funding, ongoing); includes actions, thoughts, emotions and anticipated pain points per phase; ties to a business goal; lists opportunities with owners/metrics; and ends with a concrete validation plan (e.g. interviews/field or diary studies with business owners, then testing) and open questions.

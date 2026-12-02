@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: grocery-app-usability-test-plan
-expected_outcome: |
-  A grocery-usability-test.md with goals and research questions; moderated remote qualitative method with session length; about 5 participants per user group (or justified numbers), screener criteria and inclusion of people using assistive technology; realistic, actionable task scenarios that avoid interface wording and step-by-step clues (e.g. 'get your groceries delivered before 6pm tomorrow' rather than 'tap Choose slot'), each with success criteria; a moderator script with welcome, 'testing the design not you', recording consent, think-aloud, warm-up, neutral probes and debrief; roles for note-taker/observers and debriefs; an observation sheet; and a findings/severity template.

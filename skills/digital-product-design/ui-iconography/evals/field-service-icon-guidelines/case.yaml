@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: field-service-icon-guidelines
-expected_outcome: |
-  A markdown file fixroute-icon-guidelines.md that picks one system icon set and style (e.g., Material Symbols outlined or rounded), defines standard size 24dp with alternates (20/40/48), stroke/weight (~2dp / 400) and corner rules, selected vs unselected states via fill/weight (not color alone), visible labels on bottom navigation, accessible names for icon-only buttons, large touch targets (48dp default; never below 24x24 CSS px; larger for gloves), 3:1 contrast for meaningful icons, and do/don'ts.

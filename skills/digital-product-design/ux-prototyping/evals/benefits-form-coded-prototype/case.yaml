@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: benefits-form-coded-prototype
-expected_outcome: |
-  A prototype-plan.md naming the question being tested, fidelity choices and scope (the three steps plus error and success states), test data, and notes that prototype code is not production code and should be labelled/protected if shared; and a single self-contained prototype.html where all three steps and review/submit are reachable, an invalid date of birth produces a clear plain-language inline error that preserves input, a success/confirmation state exists, markup is semantic with labelled fields and visible focus, and a banner indicates it is a prototype, not a real service.

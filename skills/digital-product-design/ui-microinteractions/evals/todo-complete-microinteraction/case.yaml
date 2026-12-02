@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: todo-complete-microinteraction
-expected_outcome: |
-  A markdown file tidy-complete-task.md specifying trigger (checkbox tap/click, keyboard Space, adequate target size), rules (optimistic update, delayed removal, edge cases like offline/sync failure), feedback (check animation ~100ms starting within 0.1s, strike-through, then removal) and an Undo toast instead of immediate deletion, loops/modes (e.g., first-time hint, celebratory moment only occasionally), full state table (default, hover, focus, pressed, completed, error, disabled), ARIA (checkbox state, live region/status announcement), not color alone, reduced-motion variant, and test cases.

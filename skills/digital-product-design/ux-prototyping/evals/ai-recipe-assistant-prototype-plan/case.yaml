@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: ai-recipe-assistant-prototype-plan
-expected_outcome: |
-  An ai-assistant-prototype-plan.md stating the design question/hypotheses (comprehension and trust of substitution suggestions); recommending a Wizard of Oz or similarly low-cost approach where a human simulates the AI responses because the model doesn't exist; choosing fidelity per dimension (interactivity, visuals, content) with reasons; scoping the tasks/screens that must work and what is faked, with realistic recipes and data; facilitator guidance for explaining the prototype medium and handling unbuilt paths without explaining the design; risks/limitations; and a handoff to a usability test.

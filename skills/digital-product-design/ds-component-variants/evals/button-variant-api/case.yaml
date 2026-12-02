@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: button-variant-api
-expected_outcome: |
-  `lumen-button-api.md` proposes a property table with one concept per property (e.g. variant/emphasis such as primary, secondary, tertiary/ghost, danger; size on a documented scale; icon position none/leading/trailing/only; fullWidth boolean), explicit defaults and identical names in Figma and code. It removes state and dark mode from the variant matrix (state as design-only preview property, driven by interaction in code; dark mode handled by theme tokens/modes), marks code-only props (onClick, ariaLabel/required for icon-only, type), lists invalid combinations, gives usage rules (e.g. one primary action per view, danger only for destructive actions), maps old names (kind, isBig, darkMode) to new ones, and notes that renames are breaking changes needing a major version/deprecation path.

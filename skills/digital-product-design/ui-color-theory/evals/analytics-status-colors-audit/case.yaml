@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: analytics-status-colors-audit
-expected_outcome: |
-  A markdown file freightline-color-audit.md that identifies: status conveyed by color alone (WCAG 1.4.1) and proposes icons/text labels; yellow #FFD400 dots likely below 3:1 non-text contrast on white; red used for both brand/primary action and 'lost' error status (one color, one meaning) with a recommended separation; non-underlined links in body text needing a non-color cue or 3:1 vs body text plus 4.5:1 vs background; provides a revised role mapping and contrast checks with concrete values or a note on how they were computed.

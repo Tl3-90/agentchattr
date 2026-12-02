@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: hospital-form-hierarchy
-expected_outcome: |
-  A markdown file carebridge-form-hierarchy.md that defines intended order, introduces distinct treatments for section titles vs labels vs help text (size/weight/color within ~3 sizes) while keeping help text at least 4.5:1, groups fields with spacing so headings sit close to their content, makes Submit the single primary action and de-emphasizes or separates/removes 'Clear form' to prevent errors, marks required fields with text not only red color, and checks hierarchy holds at larger text sizes.

@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: visual-style-guide-scope
-expected_outcome: |
-  `kitebase-visual-style-guide.md` correctly distinguishes a design system (parent, broad set of standards including components, patterns, style guides, people/process) from style guides (focused documentation: brand, content, front-end/visual), and explains why a brand PDF alone is not a design system. It provides an outline for a front-end style guide (principles, color, typography, grid/spacing, components, etc.) and drafts Color usage and Typography sections with rules stated as decisions with reasons and do/don't examples, referencing semantic tokens (e.g. border default/subtle, text tokens) rather than raw hex, a type scale with use cases including tables, and contrast requirements. It notes ownership/maintenance.

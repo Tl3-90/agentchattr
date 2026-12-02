@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: governance-charter-midsize
-expected_outcome: |
-  `northwind-ds-governance.md` defines a team model (core team with federated contributors) and roles; support channels with response targets; a step-by-step decision flow (use existing → contact team → decide snowflake vs system → prototype → review → build and test → final review → document → release → adoption/QA) with owners and exit criteria per stage; snowflake policy that tracks one-offs for possible promotion; acceptance criteria (evidence of reuse, accessibility, tokens, docs, tests); semantic versioning mapping (prop rename/removal = MAJOR; additions and deprecations = MINOR; fixes = PATCH), explicitly identifying the `type`→`variant` rename as a breaking change that needed a deprecation period with at least one minor release, migration notes/codemod; release cadence covering code, tokens, Figma kit and docs; health metrics and a periodic review of the process itself.

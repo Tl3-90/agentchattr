@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: component-doc-page-datepicker
-expected_outcome: |
-  `atlas-docs-date-picker.md` opens with a one-sentence description and status/owner/version/links, then when to use and when not to use (pointing to a text date input for memorable dates like birth dates), live example placeholders with code, variants (single vs range) and options (sizes, min/max, disabled dates), states, anatomy, content guidelines (labels, hint text, date format), do/don't pairs with reasons, a specific accessibility section (keyboard interactions for grid navigation, focus management when opening/closing, screen-reader announcements, labelling), a props table with types and defaults, related components/patterns and a changelog. Design and code guidance are on one page with consistent names.

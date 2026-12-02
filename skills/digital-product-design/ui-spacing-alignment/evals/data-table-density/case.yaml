@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: data-table-density
-expected_outcome: |
-  A markdown file tallyhouse-table-density.md specifying comfortable and compact densities with row heights and cell padding from a consistent 4/8 scale; numeric columns right-aligned with tabular figures; text left-aligned; consistent leading edges; row action icon targets never below 24x24 CSS px (or properly spaced) in compact mode and larger in comfortable/touch mode; vertical rhythm; considers text resize/text spacing overrides; explains when each density applies.

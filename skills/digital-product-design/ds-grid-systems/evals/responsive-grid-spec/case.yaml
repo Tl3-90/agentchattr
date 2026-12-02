@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: responsive-grid-spec
-expected_outcome: |
-  `tessera-grid-spec.md` sets a base unit (4 or 8px) and a token spacing scale derived from it; a breakpoint table with min widths, column counts, gutters and margins that are multiples of the base unit and justified by content rather than device names (covering the 700–1000px range); max-width behaviour; and adaptation rules per page type: catalog cards tile/fixed boxes or fluid columns, lesson reader constrains line length (roughly 40–60 or similar characters per line), dashboard uses denser gutters/panes; navigation swaps (e.g. bottom/top nav to rail/sidebar) only between functionally equivalent components. It covers grid influencers (side panels) and Figma layout grids matching CSS grid implementation, with do/don'ts.

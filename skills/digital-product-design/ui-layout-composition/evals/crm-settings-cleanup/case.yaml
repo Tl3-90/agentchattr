@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: crm-settings-cleanup
-expected_outcome: |
-  A markdown file pipewise-settings-layout.md that diagnoses card overuse, inconsistent alignment and ambiguous heading placement; proposes grouping into sections with whitespace (headings closer to their content than to the previous section), fewer containers, a single leading edge/grid, possibly a list-detail or side navigation pattern for settings categories with progressive disclosure; provides a grid and spacing ladder; addresses adaptation for smaller widths and focus/reading order.

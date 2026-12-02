@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: food-delivery-motion-spec
-expected_outcome: |
-  A markdown file munchbox-motion-spec.md with purpose per animation; durations mostly 100-500ms (feedback ~100ms, sheet enter ~250-400ms, exit shorter ~200ms) and explicit rejection of 800ms defaults for frequent actions; named easing curves (decelerate for enter, accelerate for exit, standard for on-screen) with cubic-bezier values; feedback beginning within 100ms; a timeline table (element, property, from-to, delay, duration, easing); transform/opacity for performance; interruptible animations; reduced-motion alternatives (fade instead of slide, minimal map motion); continuous map motion considerations.

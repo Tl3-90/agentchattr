@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: contribution-proposal-review
-expected_outcome: |
-  `helix-smarttable-contribution-review.md` assesses the contribution against explicit criteria: evidence of need across multiple products (only Billing so far), accessibility testing missing (tables need keyboard and screen-reader support), use of hard-coded colours instead of system tokens, documentation and tests missing, overlap with any existing table component. It reaches a reasoned decision (e.g. keep as product-specific/snowflake or incubate as experimental until criteria are met) rather than merging this sprint, and lays out next steps with driving/supporting roles (gather evidence from other teams, consolidate designs, scope, build robust version, accessibility review, docs, publish). It explains versioning (new component = minor release; experimental/beta status), communication, and keeps a respectful, collaborative tone that encourages contribution.

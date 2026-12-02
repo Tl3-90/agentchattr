@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: expense-form-wireframe-alternatives
-expected_outcome: |
-  An expense-wireframes.md with 2–3 genuinely different low-fidelity structural alternatives (e.g. single page with sections, multi-step wizard, receipt-first list) shown as ASCII wireframes; a comparison of each against the employee's task (adding multiple receipts, validation, review before submit); a recommended direction refined to mid-fidelity with annotations covering states (empty, adding receipts, validation error, submitted) and accessibility notes; realistic field labels; and avoidance of visual styling decisions, with pointers to next steps (prototype/test).

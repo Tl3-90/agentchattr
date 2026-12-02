@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: doc-site-ia-audit
-expected_outcome: |
-  `quartz-docs-audit.md` diagnoses the design/code split causing drift (diverging names like Spinner/Loader, stale screenshots, duplicated or missing content), lack of ownership/review dates and changelog, and docs not organised around reader tasks. It proposes a unified site IA (getting started for designers and developers, foundations, components, patterns, content, resources, contribution, changelog/releases), prioritises engineers and designers as primary audiences, and provides a component page template with intro, live code-rendered examples, design guidance (when to use/not, do/don't), accessibility, code/props, status and changelog. It includes a plan for migrating content, naming alignment, ownership, and testing docs with new users.

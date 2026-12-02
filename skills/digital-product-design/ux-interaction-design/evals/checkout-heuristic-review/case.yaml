@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: checkout-heuristic-review
-expected_outcome: |
-  A checkout-review.md that evaluates each step against named usability heuristics (e.g. visibility of system status, user control and freedom, error prevention, helping users recognise/diagnose/recover from errors, consistency) with location, severity and recommendation; identifies the weak signifier on 'Continue', data loss and error-code message on the address form, missing progress feedback and double-submit risk on payment (recommending immediate feedback, disabling/locking resubmission and progress indication), the transient confirmation (needs a persistent confirmation), and the missing back path; and notes that a heuristic review should be complemented by usability testing.

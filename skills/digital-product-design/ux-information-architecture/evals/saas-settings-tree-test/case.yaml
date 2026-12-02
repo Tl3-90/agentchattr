@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: saas-settings-tree-test
-expected_outcome: |
-  A settings-tree-test.md describing a tree test comparing the two structures with a between-subjects design (each participant sees one tree); task list mixing key resources, label-probing tasks, known problem areas and a warm-up, with task wording that avoids the menu labels and correct answers defined per task; participant numbers appropriate for a quantitative comparison plus a small moderated pilot; metrics including success rate, directness, time, first click and destination, with reference benchmarks or target success rates (higher for critical tasks); and guidance on turning results into label/location changes.
